@@ -11,7 +11,7 @@ Danapur Division, East Central Railway. Three tools in one static site with a fe
 `downloads/rncc-coach.apk` is the Android app (3D coach + depot portal). Its SHA-256 is in `downloads/rncc-coach.apk.sha256`.
 
 ## Deploy (Vercel)
-Import the repository as a static project (no framework). `vercel.json` sets the function time limits and the APK download headers. Set these in *Settings > Environment Variables*:
+Import the repository as a static project (no framework). The site root opens Coach 3D directly (`/` is rewritten to `coach.html`). `vercel.json` sets the function time limits and the APK download headers. Set these in *Settings > Environment Variables*:
 
 | Variable | Used by |
 |---|---|
@@ -23,7 +23,7 @@ Import the repository as a static project (no framework). `vercel.json` sets the
 Without keys the pages still load; the AI and ECR features show their offline messages.
 
 ## Local preview
-`npx serve .` (or any static server) and open `http://localhost:3000/`. The `/api/*` functions need `vercel dev`.
+`npx serve .` (or any static server) and open `http://localhost:3000/coach.html`. The `/api/*` functions need `vercel dev`.
 
 ## Notes
 - Only the files for these three tools are here. Coach 3D and the depot portal are shared with the Android app build.
