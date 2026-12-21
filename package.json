@@ -1,0 +1,9 @@
+{
+  "name": "rnccpatna",
+  "version": "1.0.0",
+  "description": "Coach 3D viewer, depot portal and ECR-OPT for Rajendra Nagar Coaching Depot, Patna",
+  "private": true,
+  "scripts": { "build": "node scripts/gen-config.js" },
+  "repository": { "type": "git", "url": "git+https://github.com/push04/rnccpatna.git" },
+  "license": "ISC"
+}
